@@ -1,0 +1,350 @@
+@font-face {
+    font-family: 'Yandex Sans Text';
+    src: url(fonts/YandexSansText-Light.woff2);
+}
+
+@font-face {
+    font-family: 'Yandex Sans Text b';
+    src: url(fonts/YandexSansText-Medium.woff2);
+}
+
+body {
+    background-color: rgb(245, 245, 245);
+}
+* {
+    font-family: 'Yandex Sans Text';
+}
+
+.header-container {
+    display: flex;
+    background-color: white;
+}
+
+.picture-header {
+    height: 40px;
+    width: 40px;
+}
+
+.find-with-picture {
+    flex-grow: 7;
+    margin: 20px 0px 20px 0px;
+    position: relative;
+}
+
+.find-with-picture::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 8px;
+    width: 40px;
+    height: 40px;
+    background-image: url(picture/find1.png);
+    background-size: contain;
+    pointer-events: none;
+}
+
+.find {
+    height: 50px;
+    width: 85%;
+    border: 0;
+    background-color: rgb(240, 240, 240);
+    border-radius: 20px;
+    padding-left: 30px;
+}
+
+.profile {
+    width: 56px;
+    height: 40px;
+}
+
+.title-dzen {
+    font-size: 34px;
+    font-family: 'Yandex Sans Text b';
+}
+
+.name-picture {
+    display: flex;
+    text-decoration: none;
+    margin-right: 100px;
+    margin-left: 20px;
+    align-self: center;
+    color: black;
+}
+
+.link-profile {
+    align-self: center;
+}
+
+::placeholder {
+    padding-left: 30px;
+    font-size: 20px;
+}
+
+.find:focus {
+    outline: none;
+}
+
+.main-container {
+    display: flex;
+}
+
+.aside-list {
+    list-style: none;
+    text-decoration: none;
+    margin-top: 15px;
+}
+.home {
+    width: 25px;
+    height: 25px;
+}
+
+.link-aside {
+    display: block;
+    text-decoration: none;
+    color: black;
+    font-family: 'Yandex Sans Text';
+    font-size: 16px;
+    padding: 0px 20px 0px 5px;
+    margin-left: 20px;
+    line-height: 30px;
+}
+
+.link-aside-home {
+    display: block;
+    text-decoration: none;
+    color: black;
+    background-color: rgb(218, 218, 218);
+    font-family: 'Yandex Sans Text b';
+    font-size: 16px;
+    border-radius: 10px;
+    padding: 0px 20px 0px 5px;
+    margin-left: 20px;
+    line-height: 30px;
+}
+
+.link-aside:hover {
+    background-color: rgb(218, 218, 218);
+    border-radius: 10px;
+}
+
+.more {
+    height: 20px;
+    width: 25px;
+}
+
+.link-aside1 {
+    text-decoration: none;
+    color: grey;
+    line-height: 28px;
+    margin-left: 20px;
+    font-family: 'Yandex Sans Text';
+    font-size: 14px;
+}
+
+.link-aside1:hover {
+    color: rgb(82, 82, 82);
+}
+
+.hr {
+    margin-left: 20px;
+}
+
+.article {
+    display: flex;
+    align-items: center;
+    gap: 1300px;
+    margin-top: 15px;
+}
+
+.article-img {
+    width: 40px;
+    height: 25px;
+}
+
+.link-article {
+    text-decoration: none;
+    color: grey;
+    font-family: 'Yandex Sans Text b';
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.link-article:hover {
+    color: rgb(82, 82, 82);
+}
+
+.button-more {
+    text-decoration: none;
+    color: black;
+    font-family: 'Yandex Sans Text b';
+    background-color: rgb(225, 225, 225);
+    border-radius: 7px;
+    padding: 10px 13px 10px 13px;
+    align-self: flex-end;
+}
+
+.button-more:hover {
+    background-color: rgb(218, 218, 218);
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 90%;
+}
+
+.articles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 10px;
+    margin: 20px 20px 0px 20px;
+}
+
+.img-element {
+    width: 350px;
+    height: 175px;
+    border-radius: 28px 28px 0 0;
+    transition: transform 0.2s;
+}
+
+.flex-element {
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    height: 350px;
+    row-gap: 15px;
+    border: 1px solid gray;
+    border-radius: 28px;
+    transition: transform 0.1s;
+    position: relative;
+}
+
+.flex-element:hover .img-element{
+    transform: scale(1.1);
+    clip-path: inset(8px 15px 10px 15px round 28px 28px 0 0);
+}
+
+.sm-img-element {
+    width: 40px;
+    height: 40px;
+}
+
+.title-for-article {
+    display: flex;
+}
+
+
+
+
+.read-and-time {
+    display: flex;
+    position: absolute;
+    top: 215px;
+    left: 45px;
+    gap: 5px;
+}
+
+.read {
+    font-size: 13px;
+    color: grey;
+    align-self: flex-end;
+    top: 0px;
+    left: 0px;
+}
+
+.time {
+    font-size: 13px;
+    color: grey;
+    align-self: flex-end;
+}
+
+
+
+
+
+
+.link-for-autor {
+    text-decoration: none;
+    color: black;
+    display: flex;
+    gap: 5px;
+}
+
+.titlem-advirt {
+    font-size: 15px;
+    padding-left: 15px;
+    color: rgb(64, 155, 236);
+}
+
+
+.link-for-autor:hover {
+    opacity: 0.6;
+}
+
+.folover-and-setting {
+    display: flex;
+    position: absolute;
+    top: 197px;
+    left: 210px;
+    gap: 5px;
+}
+
+.setting {
+    width: 15px;
+    height: 25px;
+    opacity: 0;
+}
+
+.button-folover {
+    text-decoration: none;
+    text-align: center;
+    opacity: 0;
+    background-color: rgb(225, 225, 225);
+    color: black;
+    font-size: 12px;
+    padding: 10px 15px 10px 15px;
+    border-radius: 8px;
+    font-family: 'Yandex Sans Text b';
+}
+
+.button-folover:hover {
+    background-color: rgb(218, 218, 218);
+}
+
+
+.titleb {
+    font-family: 'Yandex Sans Text b';
+    font-size: 15px;
+    padding-left: 15px;
+}
+
+.titlem {
+    font-size: 15px;
+    padding-left: 15px;
+}
+
+.flex-element:hover .setting {
+    opacity: 1;
+}
+
+.flex-element:hover .button-folover {
+    opacity: 1;
+}
+
+.flex-element:hover .time {
+    opacity: 0;
+}
+
+.flex-element:hover {
+    cursor: pointer;
+    border: 0;
+    background-color: white;
+}
+.aside {
+    flex-basis: 10%;
+}
+
+.name-article {
+    font-family: 'Yandex Sans Text b';
+}
+
